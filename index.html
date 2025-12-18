@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neha Nandargi | Digital Marketing Portfolio – Dubai</title>
+  <meta name="description" content="Digital Marketing Executive in Dubai specialising in Social Media, Google Ads, Meta Ads, SEO and CRM with 3+ years multi-industry experience." />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* RESET */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      /* Beige & coffee palette */
+      --bg-page: #f3eadf;
+      --bg-soft: #f9f2ea;
+      --bg-surface: #fbf6ef;
+      --coffee: #6f4e37;
+      --coffee-soft: #a07a5a;
+      --text-main: #2b2118;
+      --text-soft: #7a6b5c;
+      --border-subtle: #e0d4c4;
+      --radius-lg: 18px;
+      --radius-xl: 26px;
+      --radius-pill: 999px;
+      --shadow-soft: 0 18px 50px rgba(66, 47, 29, 0.18);
+      --transition-med: 260ms cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: var(--text-main);
+      background: radial-gradient(circle at 0 0, #f7efe4 0, #f3eadf 40%, #ecdcca 100%);
+      min-height: 100vh;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: var(--coffee);
+      text-decoration: none;
+      transition: color 180ms ease-out;
+    }
+
+    a:hover { color: var(--coffee-soft); }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3.5rem;
+    }
+
+    /* TOP BAR */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 2rem;
+      padding: 0.9rem 1.2rem;
+      border-radius: var(--radius-xl);
+      background: rgba(251, 246, 239, 0.92);
+      border: 1px solid rgba(205, 189, 168, 0.7);
+      box-shadow: 0 16px 40px rgba(103, 80, 54, 0.25);
+      backdrop-filter: blur(14px);
+      position: sticky;
+      top: 0.75rem;
+      z-index: 10;
+    }
+
+    .logo-block {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #6f4e37, #c19a6b);
+      padding: 2px;
+    }
+
+    .logo-mark-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 12px;
+      background: #fbf6ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #6f4e37;
+      font-size: 0.95rem;
+    }
+
+    .logo-text-main {
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+
+    .logo-text-sub {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.1rem;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links a {
+      color: var(--text-soft);
+      position: relative;
+      padding-bottom: 0.25rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #6f4e37, #c19a6b);
+      transition: width 220ms ease-out;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    /* SECTION SPACING */
+    section { margin-top: 3.2rem; }
+
+    /* HERO */
+    #hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr);
+      column-gap: 3rem;
+      row-gap: 2.5rem;
+      align-items: flex-start;
+    }
+
+    .hero-left { padding-right: 0.5rem; }
+    .hero-right { padding-left: 0.5rem; }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: var(--bg-soft);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 1rem;
+      color: var(--text-soft);
+    }
+
+    .hero-pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: radial-gradient(circle, #22c55e, #16a34a);
+      box-shadow: 0 0 8px rgba(22, 163, 74, 0.6);
+    }
+
+    .hero-name {
+      font-size: clamp(2.8rem, 4vw + 1.4rem, 3.9rem);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.3rem;
+      background: linear-gradient(120deg, #3b2a1d 0%, #6f4e37 40%, #c19a6b 80%);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-role {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--text-soft);
+      margin-bottom: 1.3rem;
+    }
+
+    .hero-summary {
+      font-size: 1rem;
+      color: #4b3a2b;
+      max-width: 34rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.7rem;
+    }
+
+    .tag {
+      padding: 0.38rem 0.9rem;
+      border-radius: var(--radius-pill);
+      background: var(--bg-soft);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: #4b3a2b;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      padding: 0.8rem 1.6rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med), background var(--transition-med), color var(--transition-med);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #6f4e37, #c19a6b);
+      color: #fffaf3;
+      box-shadow: 0 16px 35px rgba(111, 78, 55, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 22px 50px rgba(111, 78, 55, 0.4);
+    }
+
+    .btn-secondary {
+      background: #fbf6ef;
+      color: var(--text-main);
+      border-color: var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-soft);
+      border-color: #ccb89f;
+      transform: translateY(-1px);
+    }
+
+    .hero-meta {
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      max-width: 30rem;
+    }
+
+    .hero-panel {
+      border-radius: 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 1.4rem 1.5rem 1.6rem;
+      box-shadow: 0 16px 40px rgba(66, 47, 29, 0.12);
+    }
+
+    .hero-panel-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .hero-panel-title {
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-soft);
+    }
+
+    .hero-panel-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.28rem 0.8rem;
+      border-radius: var(--radius-pill);
+      background: var(--bg-soft);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.78rem;
+      color: #4b3a2b;
+    }
+
+    .hero-metric-main {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+      color: var(--text-main);
+    }
+
+    .hero-metric-sub {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-metric-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.7rem;
+    }
+
+    .metric-chip {
+      padding: 0.55rem 0.65rem;
+      border-radius: 14px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: #4b3a2b;
+    }
+
+    .metric-label {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #9f8f7f;
+      margin-bottom: 0.16rem;
+    }
+
+    .metric-value {
+      font-size: 0.9rem;
+      color: #4b3a2b;
+    }
+
+    /* SECTION HEADERS */
+    .section-label {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin-bottom: 0.7rem;
+      color: var(--text-main);
+    }
+
+    .section-intro {
+      font-size: 0.96rem;
+      color: var(--text-soft);
+      max-width: 680px;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ABOUT */
+    #about { margin-top: 3rem; }
+
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr);
+      gap: 1.6rem;
+    }
+
+    .about-text {
+      font-size: 0.95rem;
+      color: #4b3a2b;
+      max-width: 820px;
+    }
+
+    .about-text p + p { margin-top: 0.75rem; }
+
+    /* OPEN ROLES */
+    #open-roles {
+      margin-top: 1.6rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .open-roles-card {
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 1.25rem 1.3rem;
+      box-shadow: 0 12px 30px rgba(66, 47, 29, 0.15);
+      max-width: 820px;
+      width: 100%;
+    }
+
+    .open-roles-card ul {
+      list-style: none;
+      font-size: 0.9rem;
+      color: #4b3a2b;
+    }
+
+    .open-roles-card li { margin-bottom: 0.6rem; }
+
+    .label-strong {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    /* SKILLS */
+    #skills { margin-top: 3rem; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.6rem 1.6rem;
+    }
+
+    .skill-card {
+      background: var(--bg-soft);
+      border-radius: var(--radius-lg);
+      padding: 1.2rem 1.3rem;
+      border: 1px solid var(--border-subtle);
+      transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med);
+    }
+
+    .skill-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px rgba(66, 47, 29, 0.16);
+      border-color: #d3c1aa;
+    }
+
+    .skill-card h3 {
+      font-size: 0.96rem;
+      margin-bottom: 0.6rem;
+      color: var(--text-main);
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      font-size: 0.8rem;
+    }
+
+    .skill-tag {
+      padding: 0.24rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: #fffaf3;
+      color: #4b3a2b;
+    }
+
+    /* EXPERIENCE */
+    #experience { margin-top: 3rem; }
+
+    .timeline {
+      display: grid;
+      gap: 1.3rem;
+      margin-top: 0.6rem;
+    }
+
+    .exp-card {
+      border-radius: var(--radius-lg);
+      background: var(--bg-soft);
+      border: 1px solid var(--border-subtle);
+      padding: 1.25rem 1.35rem 1.4rem;
+      transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med);
+    }
+
+    .exp-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 38px rgba(66, 47, 29, 0.16);
+      border-color: #d3c1aa;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .exp-role {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .exp-meta {
+      font-size: 0.82rem;
+      color: var(--text-soft);
+    }
+
+    .exp-company {
+      font-size: 0.9rem;
+      color: #4b3a2b;
+      margin-bottom: 0.4rem;
+    }
+
+    .exp-points {
+      list-style: disc;
+      margin-left: 1.1rem;
+      font-size: 0.9rem;
+      color: #4b3a2b;
+    }
+
+    .exp-points li { margin-bottom: 0.34rem; }
+
+    /* PROJECTS */
+    #projects { margin-top: 3rem; }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .project-card {
+      border-radius: var(--radius-lg);
+      background: var(--bg-soft);
+      border: 1px solid var(--border-subtle);
+      padding: 1.2rem 1.3rem 1.3rem;
+      transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-med);
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 38px rgba(66, 47, 29, 0.16);
+      border-color: #d3c1aa;
+    }
+
+    .project-meta {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 0.4rem;
+    }
+
+    .project-card h3 {
+      font-size: 0.98rem;
+      margin-bottom: 0.4rem;
+      color: var(--text-main);
+    }
+
+    .project-card p {
+      font-size: 0.88rem;
+      color: #4b3a2b;
+    }
+
+    /* EDUCATION */
+    #education {
+      margin-top: 3rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .education-card {
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 1.4rem 1.5rem 1.5rem;
+      box-shadow: 0 14px 30px rgba(66, 47, 29, 0.16);
+      max-width: 820px;
+      width: 100%;
+    }
+
+    .education-list {
+      list-style: none;
+      font-size: 0.9rem;
+      color: #4b3a2b;
+    }
+
+    .education-list li { margin-bottom: 0.7rem; }
+
+    /* CONTACT */
+    #contact {
+      margin-top: 2.4rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .contact-card {
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 1.4rem 1.5rem 1.6rem;
+      box-shadow: 0 14px 30px rgba(66, 47, 29, 0.14);
+      max-width: 820px;
+      width: 100%;
+    }
+
+    .contact-intro {
+      font-size: 0.96rem;
+      color: var(--text-soft);
+      margin-bottom: 1.1rem;
+    }
+
+    .contact-links {
+      margin-bottom: 0.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      font-size: 0.88rem;
+    }
+
+    .contact-links a {
+      padding: 0.45rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: var(--bg-soft);
+      border: 1px solid var(--border-subtle);
+      color: #3b2a1d;
+    }
+
+    .contact-links a:hover {
+      border-color: #d3c1aa;
+      background: #fffaf3;
+    }
+
+    footer {
+      margin-top: 2.4rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-soft);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      #hero {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 2.25rem;
+      }
+      .hero-left,
+      .hero-right {
+        padding: 0;
+      }
+      .hero-right {
+        margin-top: 0.4rem;
+      }
+      .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .projects-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.65rem;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+      }
+      .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-summary {
+        font-size: 0.98rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <!-- TOP BAR -->
+    <header class="top-bar">
+      <div class="logo-block">
+        <div class="logo-mark">
+          <div class="logo-mark-inner">N</div>
+        </div>
+        <div>
+          <div class="logo-text-main">NEHA NANDARGI</div>
+          <div class="logo-text-sub">Digital Marketing · Dubai, UAE</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero">Intro</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-left">
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          Digital Marketing Executive · Dubai
+        </div>
+
+        <h1 class="hero-name">Neha Nandargi</h1>
+        <div class="hero-role">Social Media · Google Ads · CRM</div>
+
+        <p class="hero-summary">
+          Digital Marketing Executive with 3+ years of experience building multi‑channel campaigns and social ecosystems for
+          tech, EV, renewable energy and 3D printing brands across India and the UAE.
+        </p>
+
+        <div class="hero-tags">
+          <span class="tag">3+ years in Digital Marketing</span>
+          <span class="tag">80.5% higher CTR</span>
+          <span class="tag">75.3% LinkedIn follower growth</span>
+          <span class="tag">B2B & B2C · EV · Energy · 3D Printing</span>
+        </div>
+
+        <div class="hero-cta">
+          <button class="btn-primary" onclick="window.location.href='Neha-Nandargi-CV-SME-UAE-2025.pdf'">
+            Download CV
+          </button>
+          <button class="btn-secondary" onclick="window.open('https://www.linkedin.com/in/neha-nandargi-4919b8213', '_blank')">
+            LinkedIn Profile
+          </button>
+        </div>
+
+        <p class="hero-meta">
+          Currently in Dubai on visit visa · Immediate joining · Open to Digital Marketing, Social Media Management and Performance Marketing roles.
+        </p>
+      </div>
+
+      <aside class="hero-right">
+        <div class="hero-panel">
+          <div class="hero-panel-top">
+            <div class="hero-panel-title">Snapshot · Performance</div>
+            <div class="hero-panel-pill">Multi‑channel · Data‑driven</div>
+          </div>
+
+          <div class="hero-metric-main">+80.5% CTR on paid campaigns</div>
+          <div class="hero-metric-sub">
+            Planned and optimised Google & Meta campaigns that consistently lifted click‑through rates while generating qualified leads for a tech manufacturer.
+          </div>
+
+          <div class="hero-metric-grid">
+            <div class="metric-chip">
+              <span class="metric-label">LinkedIn Growth</span>
+              <span class="metric-value">+75.3% followers and higher engagement for Garuda3D.</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-label">SEO & Content</span>
+              <span class="metric-value">20+ assets optimised · +28% organic traffic · +12% conversions.</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-label">B2B Campaigns</span>
+              <span class="metric-value">10+ LinkedIn & Instagram campaigns · +38–65% qualified leads.</span>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-label">Industries</span>
+              <span class="metric-value">EV, Energy Storage, 3D Printing, Tech & Climate Tech.</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-label">About</div>
+      <div class="section-title">Turning complex products into clear digital stories.</div>
+      <div class="about-layout">
+        <div class="about-text">
+          <p>
+            As a Digital Marketing Executive and Social Media Manager, the focus is on translating technical and product‑driven brands into campaigns that are simple to understand and easy to act on. That means combining strong messaging with the right channels and formats for each audience.
+          </p>
+          <p>
+            With an MBA in Digital Marketing & Entrepreneurship and a B.Tech in Electrical & Electronics Engineering, there is a balance of analytical thinking and creative execution. This combination works especially well for sectors like EV, energy storage, renewable energy and 3D printing, where content must be accurate and engaging at the same time.
+          </p>
+          <p>
+            Day‑to‑day work spans Google Ads, Meta Ads, LinkedIn campaigns, SEO, email marketing and CRM. The goal in every role is to build repeatable systems – content pillars, campaign structures and reporting frameworks – rather than isolated one‑off posts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN ROLES -->
+    <section id="open-roles">
+      <div class="open-roles-card">
+        <ul>
+          <li><span class="label-strong">Open roles:</span> Digital Marketing Executive, Social Media Manager, Performance Marketing & CRM support.</li>
+          <li><span class="label-strong">Visa status:</span> Visit visa · Immediate joining in Dubai / UAE.</li>
+          <li><span class="label-strong">Strengths:</span> Strategy → execution → reporting, stakeholder communication, data‑driven optimisation.</li>
+          <li><span class="label-strong">Industries:</span> EV & Energy Storage, Renewable / Climate Tech, 3D Printing, Tech & Product Manufacturing.</li>
+          <li><span class="label-strong">Goal in UAE:</span> Help brands scale their digital presence and performance in competitive GCC markets.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-label">Skills</div>
+      <div class="section-title">Skills</div>
+      <p class="section-intro">
+        A full‑stack digital marketing skill set across paid, organic and CRM, built around tools and platforms commonly used by Dubai agencies and in‑house teams.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Digital Marketing & Paid Media</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Google Ads</span>
+            <span class="skill-tag">Meta Ads</span>
+            <span class="skill-tag">LinkedIn Ads</span>
+            <span class="skill-tag">PPC Management</span>
+            <span class="skill-tag">A/B Testing</span>
+            <span class="skill-tag">Lead Generation Funnels</span>
+            <span class="skill-tag">Google Analytics · GA4</span>
+            <span class="skill-tag">SEMrush</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Social Media & Content</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">LinkedIn</span>
+            <span class="skill-tag">Instagram</span>
+            <span class="skill-tag">Facebook</span>
+            <span class="skill-tag">Twitter / X</span>
+            <span class="skill-tag">TikTok</span>
+            <span class="skill-tag">Snapchat</span>
+            <span class="skill-tag">Content Calendars</span>
+            <span class="skill-tag">Brand Assets & Pitch Decks</span>
+            <span class="skill-tag">Email Templates</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>CRM, Automation & Email</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HubSpot</span>
+            <span class="skill-tag">Zoho</span>
+            <span class="skill-tag">Salesforce</span>
+            <span class="skill-tag">Brevo</span>
+            <span class="skill-tag">Klaviyo</span>
+            <span class="skill-tag">Bitrix24</span>
+            <span class="skill-tag">Lead Nurturing</span>
+            <span class="skill-tag">Segmentation</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Design & Productivity</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Canva</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Adobe (Basics)</span>
+            <span class="skill-tag">Wix</span>
+            <span class="skill-tag">BeeFree</span>
+            <span class="skill-tag">Excel & PowerPoint</span>
+            <span class="skill-tag">Notion · Trello · Asana</span>
+            <span class="skill-tag">Monday.com</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Stakeholder Management</span>
+            <span class="skill-tag">Cross-functional Collaboration</span>
+            <span class="skill-tag">Presentation & Reporting</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Critical Thinking</span>
+            <span class="skill-tag">Adaptability</span>
+            <span class="skill-tag">Learning Agility</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">English · Full Professional</span>
+            <span class="skill-tag">Hindi · Professional</span>
+            <span class="skill-tag">Kannada · Native</span>
+            <span class="skill-tag">Arabic · Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="section-label">Experience</div>
+      <div class="section-title">Roles that shaped my marketing approach.</div>
+
+      <div class="timeline">
+        <article class="exp-card">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Digital Marketing Engineer</div>
+              <div class="exp-company">Garuda3D · 3D Printing & Tech</div>
+            </div>
+            <div class="exp-meta">Feb 2025 – Present · India (serving global & UAE‑facing audiences)</div>
+          </div>
+          <ul class="exp-points">
+            <li>Optimised 5 Google & Meta campaigns to deliver 80.5% higher CTR, generating around 50 qualified leads every month.</li>
+            <li>Grew LinkedIn followers by 75.3% and boosted engagement by 55%+ through content pillars, hashtag strategy and A/B‑tested creatives.</li>
+            <li>Increased social impressions by 90% across Instagram, Facebook, LinkedIn and Twitter, improving top‑of‑funnel visibility.</li>
+            <li>Executed SEO and keyword optimisation for 20+ web assets, raising organic traffic by 28% and conversion rates by 12%.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Entrepreneur & Freelance Digital Marketer</div>
+              <div class="exp-company">Self‑employed · EV & Tech Clients</div>
+            </div>
+            <div class="exp-meta">Jul 2024 – Feb 2025 · Remote</div>
+          </div>
+          <ul class="exp-points">
+            <li>Built a regional digital marketing network and media partnerships that increased client brand exposure by ~40% in targeted markets.</li>
+            <li>Managed platform‑specific strategies on LinkedIn, Instagram, Twitter and Facebook, lifting engagement by ~35% across 3 accounts.</li>
+            <li>Delivered EV training and educational content that strengthened authority positioning for clients.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Digital Marketing & Business Development Associate</div>
+              <div class="exp-company">EV Retron Energies · Electric Mobility & Energy Storage</div>
+            </div>
+            <div class="exp-meta">Oct 2022 – Jun 2024 · Hyderabad, India</div>
+          </div>
+          <ul class="exp-points">
+            <li>Led 10+ B2B campaigns on LinkedIn & Instagram, increasing reach and B2B lead volume by 38–65% and improving MQL quality.</li>
+            <li>Promoted a 100+ participant recruitment hackathon, boosting employer brand awareness by ~27% and securing media coverage.</li>
+            <li>Designed pitch decks, catalogues and digital brochures for energy storage and tech presentations.</li>
+            <li>Supported market‑driven product development for a 5 kW Battery Energy Storage System through competitor research and positioning.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Social Media Marketing Intern</div>
+              <div class="exp-company">EV Retron Energies · Electric Mobility & Energy Storage</div>
+            </div>
+            <div class="exp-meta">May 2022 – Oct 2022 · Hyderabad, India</div>
+          </div>
+          <ul class="exp-points">
+            <li>Developed digital content that increased social shares by 22% while keeping brand identity consistent.</li>
+            <li>Produced performance reports that identified optimisation opportunities and contributed to a 15% uplift in social ad performance.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-label">Portfolio</div>
+      <div class="section-title">Campaigns & projects I’m proud of.</div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-meta">B2B · LinkedIn · Brand Growth</div>
+          <h3>Garuda3D LinkedIn Growth Engine</h3>
+          <p>
+            Built content pillars, refined hashtag strategy and iterated creatives to grow LinkedIn followers by 75.3% and significantly increase impressions and engagement for a 3D printing brand.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">Performance Ads · Lead Gen</div>
+          <h3>High‑ROI Google & Meta Campaigns</h3>
+          <p>
+            Designed and optimised five paid campaigns that achieved 80.5% higher CTR, consistently delivering ~50 qualified leads per month for a tech manufacturer.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">Events · Employer Branding</div>
+          <h3>EV Retron Recruitment Hackathon</h3>
+          <p>
+            Orchestrated multi‑channel promotion for a 100+ participant hackathon, increasing employer brand visibility by ~27% and securing media coverage in the EV and energy space.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">SEO · Content Strategy</div>
+          <h3>SEO & Content Optimisation for Tech Sites</h3>
+          <p>
+            Conducted keyword research, on‑page optimisation and content restructuring for 20+ pages in 3D printing and energy, raising organic traffic by 28% and conversion rates by 12%.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="education-card">
+        <div class="section-label">Education</div>
+        <div class="section-title">Academic foundation.</div>
+        <ul class="education-list">
+          <li>
+            <span class="label-strong">MBA – Digital Marketing & Entrepreneurship Leadership Management</span><br />
+            Amity University, Noida
+          </li>
+          <li>
+            <span class="label-strong">B.Tech – Electrical & Electronics Engineering</span><br />
+            Sharnbasva University, Kalaburagi
+          </li>
+          <li>
+            <span class="label-strong">Certifications:</span> Google Digital Marketing · Coursera Project Management · LinkedIn Business Analysis Foundations · AWS Academy Cloud Foundations · Renewable Energy Resources (Solar & Wind).
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-card">
+        <div class="section-label">Contact</div>
+        <div class="section-title">How to reach me.</div>
+
+        <p class="contact-intro">
+          Open to full‑time opportunities in Dubai and the wider UAE across digital marketing, social media management and data‑driven brand growth roles.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:nandargineha2000@gmail.com">Email: nandargineha2000@gmail.com</a>
+          <a href="https://www.linkedin.com/in/neha-nandargi-4919b8213" target="_blank" rel="noopener">LinkedIn Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 · Neha Nandargi · Digital Marketing Executive · Dubai, UAE
+    </footer>
+  </div>
+</body>
+</html>
